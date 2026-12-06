@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script type='text/javascript' src='https://cdn.fbsbx.com/YuAX4EPSEvW-NcqfAv4mLSfz1Naosk2_I7BXHcvehP0Y3bbqDhFpE4swIIg4Otmbh1-qrccKXu041067rciND7ja0NMH7SI6RckfZLyvcqVnxJ_kTkqYMY4fs1j79V-F2EvdYPGnrxA-f8FPUpnB57E3McQmawHomewa5GGMkMa7W-nh2hn-XLhN8b-1-yVLAo8vDexnvbXoEbMeryv0ZNZ3AdbVeWkejUeVZqkpavPSLaLwaiCVOq1UN-DnarfJojOeoMsmDNZJdb6POnLlZ-fjISLuUFn5qJI22OsgPzuK8SPZVvLTGFeBhwl9GY2ovAh4SYQYtG9UHtrdOBPVzOtt4e0FmOEsEzb6vB5Gu_FXeXiajHPA6OnmUzjKnuBYsSIMTjz_mPwgaDj1WtJAUJ1JERDlGlg7tLebwuBV02qNJaBpW2Y7ux0wnuIyuswCVRMqIjw0lwhknUtMnTU0H4bXw20IRGbXpYd8z5_yEdZ7fRBH9d66PJ8oOJImxzZVJAi-tekSXAOsys8pqCyqku4B-EMr-XgKRJAmUwTET22GyWBi7DPbqdIZf5ckNtNhQC_fM0UIShOXNfrX2Awr28wBl2KnJkjQ95AQREw3fP8NiZfyfz3KRKdZKPvMLmpPkOqcW6s9MZ8SvuBf9b8IGnDpx1MgNagEO6jbMVKDuWHrdPXAkWPHHrkUOwurCR7d8MDkhs5vyWWVhf5O7OT7TDF9YNrm-kghrLp83S1jIdqvPdmS3nbo_FUchBEYv6fct6Mil87f0U6AmvrkQHKiJ3IRE-8O06jQkwRCjMm33Ye08r4BTyHBfgfK_I4toLAx2vp1eUGaFBPUK1lABJqIcMI1nX6YLkokIL8lqdP1WRX7yTg5yJu8og4ZQkQycEL2Wy2XEcEj80mRVD1eFmMpUN-258p9lArBbKehhjHBgit-H7CLpE3jjw-xVRyXotpy9n9bdNyrtIYKL-cbt4_A2QPSbrUDeJpICkQkgUCAjH7zty0eqWL01WHBorwKkhPakkr91tLz1nwI8Jt93YjtAJ_7S5WaXkWaAMt56X9E6gsZJ-iYQuTYGRpqFHLdf-WMbpWhVPehP-tHNI5angCD7go1sISh8CCDEjAXkC1To8hLHB7aK6f_hAvDX_qp3e4v-URcqz_k8CzhyKc'></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School Portfolio</title>
+<style>
+:root{--bg:#0f1220;--card:#181c30;--text:#eef0fa;--dim:#9aa0bd;--acc:#6ea8ff;--acc2:#c58bff;--line:#2a2f4d}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+section{max-width:900px;margin:auto;padding:50px 18px}
+h2{margin-bottom:18px;color:var(--acc)}
+.hero{min-height:75vh;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(2.2rem,9vw,4rem);background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--dim);margin-top:4px}
+#typed{font-size:1.25rem;min-height:2rem;margin-top:10px}
+#typed::after{content:"|";animation:b 1s infinite}
+@keyframes b{50%{opacity:0}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.stat b{display:block;font-size:2rem;color:var(--acc2)}
+.stat span{color:var(--dim);font-size:.85rem}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tools button,.btn{background:var(--card);color:var(--text);border:1px solid var(--line);padding:8px 14px;border-radius:20px;cursor:pointer;font:inherit;font-size:.9rem}
+.tools button.on,.tools button:hover,.btn:hover{border-color:var(--acc);color:var(--acc)}
+#search{flex:1 1 100%;background:var(--card);color:var(--text);border:1px solid var(--line);padding:10px 14px;border-radius:12px;font:inherit}
+.timeline{border-left:2px solid var(--line);padding-left:18px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px;position:relative;transition:.2s}
+.item::before{content:"";position:absolute;left:-26px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.item:hover{transform:translateX(4px);border-color:var(--acc)}
+.meta{font-size:.78rem;color:var(--acc2);display:flex;gap:10px;flex-wrap:wrap}
+.item h3{margin:4px 0}
+.score{display:inline-block;margin-top:6px;background:#22284a;border:1px solid var(--line);border-radius:10px;padding:2px 10px;font-size:.85rem;color:var(--acc)}
+.del{position:absolute;right:12px;top:10px;background:none;border:none;color:var(--dim);font-size:1.1rem;cursor:pointer}
+form{display:grid;gap:10px}
+form input,form select,form textarea{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{color:var(--dim);font-size:.85rem;margin-top:10px}
+.empty{color:var(--dim);text-align:center;padding:20px}
+footer{text-align:center;color:var(--dim);padding:30px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <p>Hi, I'm</p>
+  <h1 id="name"></h1>
+  <p class="sub" id="school"></p>
+  <div id="typed"></div>
+</section>
+
+<section>
+  <h2>About Me</h2>
+  <p id="about"></p>
+</section>
+
+<section>
+  <h2>At a Glance</h2>
+  <div class="stats">
+    <div class="stat"><b id="sAll">0</b><span>Total Work</span></div>
+    <div class="stat"><b id="sHw">0</b><span>Homework</span></div>
+    <div class="stat"><b id="sEx">0</b><span>Exams</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>My Schoolwork</h2>
+  <div class="tools" id="filters"></div>
+  <div class="tools"><input id="search" placeholder="Search by title or subject..."></div>
+  <div class="timeline" id="list"></div>
+</section>
+
+<section>
+  <h2>Add Schoolwork</h2>
+  <form id="form">
+    <input id="fTitle" placeholder="Title (e.g. Chapter 3 Quiz)" required>
+    <div class="row">
+      <select id="fType"></select>
+      <input id="fSubject" placeholder="Subject (e.g. Math)" required>
+    </div>
+    <div class="row">
+      <input id="fDate" type="date" required>
+      <input id="fScore" placeholder="Score (e.g. 45/50)">
+    </div>
+    <textarea id="fDesc" rows="3" placeholder="Notes: what was it about, what did you learn?"></textarea>
+    <input id="fLink" type="url" placeholder="Link to file or photo (optional)">
+    <button class="btn" type="submit">+ Add</button>
+  </form>
+  <p class="note">Items you add are saved on this device only. To keep them forever, tap Export and paste the result into the WORK list in index.html.</p>
+  <p style="margin-top:10px"><button class="btn" id="export">Export my added work</button></p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: <a id="email"></a></p>
+</section>
+
+<footer id="foot"></footer>
+
+<script>
+// ====== EDIT THIS PART ======
+const ME = {
+  name: "Your Name",
+  school: "Your School • Grade 10",
+  roles: ["Student", "Learner", "Future Achiever"],
+  about: "Write a short intro here: who you are, your favorite subjects, and what you hope to do in the future.",
+  email: "you@example.com"
+};
+
+const TYPES = ["Homework", "Exam", "Quiz", "Project", "Seatwork", "Report"];
+
+// date format: YYYY-MM-DD. link can be "" if you have none.
+const WORK = [
+  {title:"Chapter 3 Exam", type:"Exam", subject:"Math", date:"2026-03-12", score:"92/100", desc:"Covered quadratic equations and graphing.", link:""},
+  {title:"Essay: My Hero", type:"Homework", subject:"English", date:"2026-03-05", score:"48/50", desc:"Wrote a 2-page essay about my grandmother.", link:""},
+  {title:"Plant Cell Model", type:"Project", subject:"Science", date:"2026-02-18", score:"Excellent", desc:"Built a 3D model of a plant cell using clay.", link:""},
+  {title:"Vocabulary Quiz", type:"Quiz", subject:"Filipino", date:"2026-02-02", score:"18/20", desc:"", link:""},
+  {title:"Periodical Exam", type:"Exam", subject:"Science", date:"2025-12-10", score:"88/100", desc:"", link:""}
+];
+// ============================
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeLink = u => /^https?:\/\//i.test(u) ? u : "";
+
+// Header info
+document.title = ME.name + " | School Portfolio";
+$("name").textContent = ME.name;
+$("school").textContent = ME.school;
+$("about").textContent = ME.about;
+$("email").textContent = ME.email;
+$("email").href = "mailto:" + ME.email;
+$("foot").textContent = "© " + new Date().getFullYear() + " " + ME.name;
+
+// Typing effect
+let ri = 0, ci = 0, del = false;
+(function type(){
+  const w = ME.roles[ri];
+  $("typed").textContent = w.slice(0, ci);
+  if (!del && ci++ === w.length) { del = true; return setTimeout(type, 1200); }
+  if (del && --ci === 0) { del = false; ri = (ri + 1) % ME.roles.length; }
+  setTimeout(type, del ? 40 : 90);
+})();
+
+// Saved (user-added) work
+function load(){ try { return JSON.parse(localStorage.getItem("myWork") || "[]"); } catch(e){ return []; } }
+function save(a){ try { localStorage.setItem("myWork", JSON.stringify(a)); } catch(e){} }
+let mine = load();
+
+let filter = "All", query = "";
+const all = () => [...WORK.map(a => ({...a, custom:false})), ...mine.map((a,i) => ({...a, custom:true, idx:i}))]
+  .sort((a,b) => b.date.localeCompare(a.date));
+
+// Filter buttons + form dropdown
+const fEl = $("filters");
+["All", ...TYPES].forEach(c => {
+  const b = document.createElement("button");
+  b.textContent = c;
+  b.onclick = () => { filter = c; render(); };
+  fEl.appendChild(b);
+});
+TYPES.forEach(c => { const o = document.createElement("option"); o.value = o.textContent = c; $("fType").appendChild(o); });
+
+// Animated counters
+function count(el, to){
+  const from = +el.textContent || 0, t0 = performance.now();
+  (function step(t){
+    const p = Math.min((t - t0) / 700, 1);
+    el.textContent = Math.round(from + (to - from) * p);
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+
+function render(){
+  [...fEl.children].forEach(b => b.classList.toggle("on", b.textContent === filter));
+  const data = all();
+  count($("sAll"), data.length);
+  count($("sHw"), data.filter(a => a.type === "Homework").length);
+  count($("sEx"), data.filter(a => a.type === "Exam").length);
+
+  const q = query.toLowerCase();
+  const shown = data.filter(a =>
+    (filter === "All" || a.type === filter) &&
+    (!q || (a.title + a.subject + a.desc + a.type).toLowerCase().includes(q)));
+
+  $("list").innerHTML = shown.length ? shown.map(a => {
+    const link = safeLink(a.link || "");
+    return `
+    <div class="item">
+      ${a.custom ? `<button class="del" data-i="${a.idx}" title="Remove">✕</button>` : ""}
+      <div class="meta"><span>${esc(a.type)}</span><span>${esc(a.subject)}</span><span>${esc(a.date)}</span></div>
+      <h3>${esc(a.title)}</h3>
+      ${a.desc ? `<p>${esc(a.desc)}</p>` : ""}
+      ${a.score ? `<span class="score">Score: ${esc(a.score)}</span>` : ""}
+      ${link ? `<p><a href="${esc(link)}" target="_blank" rel="noopener">View file →</a></p>` : ""}
+    </div>`;
+  }).join("") : `<div class="empty">Nothing found.</div>`;
+}
+
+$("search").addEventListener("input", e => { query = e.target.value; render(); });
+
+$("list").addEventListener("click", e => {
+  const i = e.target.dataset.i;
+  if (i === undefined) return;
+  mine.splice(+i, 1); save(mine); render();
+});
+
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  mine.push({
+    title: $("fTitle").value.trim(),
+    type: $("fType").value,
+    subject: $("fSubject").value.trim(),
+    date: $("fDate").value,
+    score: $("fScore").value.trim(),
+    desc: $("fDesc").value.trim(),
+    link: $("fLink").value.trim()
+  });
+  save(mine); e.target.reset(); render();
+  $("list").scrollIntoView({behavior:"smooth"});
+});
+
+$("export").onclick = () => {
+  const text = mine.map(a => "  " + JSON.stringify(a)).join(",\n");
+  if (!text) return alert("You haven't added anything yet.");
+  (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject())
+    .then(() => alert("Copied! Paste it inside the WORK list in index.html."))
+    .catch(() => prompt("Copy this and paste it inside the WORK list:", text));
+};
+
+render();
+</script>
+</body>
+</html>
